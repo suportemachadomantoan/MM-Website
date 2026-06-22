@@ -6,11 +6,115 @@
     <title>Bootstrap demo</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   </head>
-  <body>
-      
-    <h1>Hello, world!</h1>
-      <p> test deploy</p>
-      <button type="button" class="btn btn-success">cliquuee</button>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-  </body>
+<body class="grid-bg">
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top glass-nav py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4 tracking-wider" href="#">NEXUS<span class="text-gradient">.AI</span></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-3 text-center pt-3 pt-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#hero">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Tecnologia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#stats">Dados</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-neon px-4 py-2" href="#cta">Acessar Terminal</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero" class="section-padding d-flex align-items-center min-vh-100">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <div class="d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill mb-4" style="background: rgba(0, 242, 254, 0.05); border: 1px solid rgba(0, 242, 254, 0.15);">
+                        <span class="badge bg-info rounded-circle p-1"><span class="visually-hidden">New</span></span>
+                        <span class="text-info small fw-bold tracking-wide text-uppercase">Protocolo 2.0 Ativo</span>
+                    </div>
+                    <h1 class="display-2 fw-bold mb-4 lh-sm">A nova era da inteligência <span class="text-gradient">descentralizada.</span></h1>
+                    <p class="lead text-white-50 mb-5 fs-5">Sincronize seus dados com ecossistemas autônomos de alta velocidade. Simples, veloz e blindado contra o amanhã.</p>
+                    <div class="d-grid gap-3 d-sm-flex justify-content-sm-center justify-content-lg-start">
+                        <button class="btn btn-neon btn-lg px-5 py-3 shadow">Inicializar Core</button>
+                        <button class="btn btn-outline-neon btn-lg px-5 py-3">Documentação</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 position-relative text-center">
+                    <div class="position-absolute top-50 start-50 translate-middle" style="width: 300px; height: 300px; background: var(--accent-cyan); filter: blur(120px); opacity: 0.15; z-index: -1;"></div>
+                    <div class="p-5 cyber-card d-inline-block position-relative overflow-hidden">
+                        <i class="bi bi-cpu text-gradient" style="font-size: 7rem;"></i>
+                        <div class="mt-3 text-mono tracking-widest text-white-50 small">SISTEMA OPERACIONAL // ONLINE</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="section-padding position-relative">
+        <div class="container">
+            <div class="text-center mb-5 max-w-2xl mx-auto">
+                <h2 class="display-5 fw-bold mb-3">Módulos de <span class="text-gradient">Hiper-Performance</span></h2>
+                <p class="text-white-50 fs-5">Infraestrutura construída com arquitetura limpa e criptografia quântica.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card cyber-card p-4 h-100 text-white">
+                        <div class="card-body">
+                            <i class="bi bi-shield-lock text-info fs-1 mb-3 d-block"></i>
+                            <h4 class="fw-bold mb-3">Segurança Zero-Knowledge</h4>
+                            <p class="text-white-50 lh-lg">Seus dados pertencem estritamente a você. Chaves privadas geradas localmente sem rastros no servidor.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card cyber-card p-4 h-100 text-white">
+                        <div class="card-body">
+                            <i class="bi bi-lightning-charge text-info fs-1 mb-3 d-block"></i>
+                            <h4 class="fw-bold mb-3">Latência Sub-Milissegundo</h4>
+                            <p class="text-white-50 lh-lg">Processamento distribuído em borda (Edge Computing) garantindo respostas imediatas globalmente.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card cyber-card p-4 h-100 text-white">
+                        <div class="card-body">
+                            <i class="bi bi-graph-up-arrow text-info fs-1 mb-3 d-block"></i>
+                            <h4 class="fw-bold mb-3">Métricas Preditivas</h4>
+                            <p class="text-white-50 lh-lg">Antecipe gargalos operacionais antes mesmo que eles aconteçam usando nossos modelos neurais integrados.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="section-padding bg-black bg-opacity-40 border-top border-bottom style" style="border-color: var(--glass-border) !important;">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-6 col-md-3">
+                    <div class="display-4 fw-bold text-gradient">99.99%</div>
+                    <div class="text-white-50 small text-uppercase tracking-wider mt-2">Uptime do Core</div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="display-4 fw-bold text-gradient">24M+</div>
+                    <div class="text-white-50 small text-uppercase tracking-wider mt-2">Requisições/s</div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="display-4 fw-bold text-gradient">&lt; 2ms</div>
+                    <div class="text-white-50 small text-uppercase tracking-wider mt-2">Tempo de Resposta</div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="display-4 fw-bold text-gradient">0%</div>
+                    <div class="text-white-50 small text-uppercase tracking-wider mt-2">Falhas Críticas</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5">
+        <div class="container text-center text-white-50 small">
+            <p class="mb-0">&copy; 2026 NEXUS.AI. Sistemas Autônomos Protegidos.</p>
+        </div>
+    </footer>
 </html>
