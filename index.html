@@ -708,27 +708,27 @@
     <div class="row g-4">
       <div class="col-lg-7 reveal">
         <div class="contact-panel">
-          <form id="contactForm">
+          <form id="contactForm" action="https://formspree.io/f/xqevalbq" method="POST">
             <div class="row g-3">
               <div class="col-md-6">
                 <label class="form-label">Nome</label>
-                <input type="text" class="form-control" placeholder="Seu nome completo" required>
+                <input name="Nome" type="text" class="form-control" placeholder="Seu nome completo" required>
               </div>
               <div class="col-md-6">
                 <label class="form-label">Empresa</label>
-                <input type="text" class="form-control" placeholder="Nome da empresa">
+                <input name="Empresa" type="text" class="form-control" placeholder="Nome da empresa">
               </div>
               <div class="col-md-6">
                 <label class="form-label">E-mail</label>
-                <input type="email" class="form-control" placeholder="voce@empresa.com" required>
+                <input name="email" type="email" class="form-control" placeholder="voce@empresa.com" required>
               </div>
               <div class="col-md-6">
                 <label class="form-label">WhatsApp</label>
-                <input type="tel" class="form-control" placeholder="(00) 00000-0000" required>
+                <input name="WhatsApp" type="tel" class="form-control" placeholder="(00) 00000-0000" required>
               </div>
               <div class="col-12">
                 <label class="form-label">O que você precisa?</label>
-                <textarea class="form-control" rows="4" placeholder="Ex: nossa rede cai com frequência e precisamos de um diagnóstico."></textarea>
+                <textarea name="Mensagem" class="form-control" rows="4" placeholder="Ex: nossa rede cai com frequência e precisamos de um diagnóstico."></textarea>
               </div>
               <div class="col-12">
                 <button type="submit" class="btn-gold w-100 py-2">Enviar solicitação</button>
@@ -838,16 +838,7 @@
   }, {threshold:0.4});
   if(ring) ringIo.observe(ring);
 
-  // Contact form (placeholder submit -> WhatsApp handoff)
-  const form = document.getElementById('contactForm');
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    const btn = form.querySelector('button[type="submit"]');
-    const original = btn.textContent;
-    btn.textContent = 'Solicitação enviada ✓';
-    btn.style.opacity = '0.85';
-    setTimeout(() => { btn.textContent = original; btn.style.opacity = '1'; form.reset(); }, 2500);
-  });
+  // Contact form — handled by Formspree (no JS needed)
 </script>
 </body>
 </html>
